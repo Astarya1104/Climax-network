@@ -1,0 +1,101 @@
+:root{
+  --bg:#0f2629;
+  --card:#14292b;
+  --muted:#9aa8a9;
+  --accent1: linear-gradient(180deg,#ff8a2b,#ff5a1a);
+  --accent:#ff7a2b;
+  --white:#f7f9f9;
+  --glass: rgba(255,255,255,0.03);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--white);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+  font-size:16px;
+}
+.container{max-width:1100px;margin:0 auto;padding:24px}
+.site-header{background:transparent;position:sticky;top:0;z-index:20}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--white)}
+.logo{width:48px;height:48px;object-fit:contain;border-radius:8px}
+.brand-text{font-weight:700;letter-spacing:1px}
+.nav{display:flex;gap:14px;align-items:center}
+.nav a{color:var(--muted);text-decoration:none;padding:8px;border-radius:8px}
+.nav a:hover{color:var(--white);background:var(--glass)}
+.cta{background:linear-gradient(90deg,#ff8a2b,#ff5a1a);color:#071416;padding:8px 12px;border-radius:8px;font-weight:600}
+.nav-toggle{display:none;background:none;border:0;color:var(--white);font-size:20px}
+
+/* HERO */
+.hero{padding:56px 0}
+.hero-inner{display:flex;align-items:center;gap:24px;justify-content:space-between}
+.hero-text{max-width:620px}
+.hero h1{font-size:48px;margin:0 0 12px}
+.lead{color:var(--muted);margin:0 0 18px}
+.hero-art img{width:220px;height:220px;object-fit:contain;border-radius:14px;background:linear-gradient(180deg,#0d2b2b, #122f32);padding:24px}
+
+/* Sections */
+.section{padding:40px 0}
+.section.alt{background:rgba(255,255,255,0.01);border-top:1px solid rgba(255,255,255,0.02)}
+h2{margin-top:0}
+.features{display:flex;gap:20px;list-style:none;padding:0;margin:16px 0}
+.features li{background:var(--card);padding:12px;border-radius:10px;flex:1;color:var(--muted);}
+
+/* Tokenomics grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.roadmap{padding-left:18px}
+.team-grid{display:flex;gap:12px;flex-wrap:wrap}
+.member{display:flex;gap:12px;align-items:center;background:var(--card);padding:12px;border-radius:8px}
+.avatar{width:48px;height:48px;border-radius:10px;background:linear-gradient(180deg,#ff8a2b,#ff5a1a);display:flex;align-items:center;justify-content:center;font-weight:700;color:#071416}
+
+/* Footer */
+.site-footer{padding:18px 0;text-align:center;color:var(--muted);border-top:1px solid rgba(255,255,255,0.02)}
+
+/* Responsive */
+@media (max-width:800px){
+  .hero-inner{flex-direction:column-reverse;text-align:center}
+  .nav{position:absolute;right:16px;top:70px;flex-direction:column;background:var(--card);padding:12px;border-radius:10px;display:none}
+  .nav.open{display:flex}
+  .nav-toggle{display:block}
+}
+.social-links {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.social-icon span {
+  display: none; /* hide text, only show circle */
+}
+
+.social-icon.telegram {
+  background-color: #229ED9;
+}
+
+.social-icon.twitter {
+  background-color: #000000;
+}
+
+.social-icon:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
