@@ -1,168 +1,349 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="id">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>CLIMAX Network — Token $CLIMAX</title>
-  <meta name="description" content="CLIMAX Network - utility token and DeFi ecosystem for accelerating on-chain projects." />
-  <link rel="stylesheet" href="styles.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaScape Indonesia - Seni Dalam Air</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#">
-        <img src="./CLIMAX.jpg" alt="CLIMAX logo" class="logo" />
-        <span class="brand-text">CLIMAX</span>
-      </a>
-      <nav class="nav">
-        <a href="#about">About</a>
-        <a href="#tokenomics">Tokenomics</a>
-        <a href="#roadmap">Roadmap</a>
-        <a href="#team">Team</a>
-        <a href="#faq">FAQ</a>
-        <a class="cta" href="whitepaper.md" download>Whitepaper</a>
-      </nav>
-      <button class="nav-toggle" aria-label="toggle menu">☰</button>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loading-screen">
+        <div class="loader">
+            <div class="loader-bubble"></div>
+            <div class="loader-bubble"></div>
+            <div class="loader-bubble"></div>
+            <div class="loader-fish">
+                <i class="fas fa-fish"></i>
+            </div>
+            <div class="loader-text">
+                <span>A</span><span>q</span><span>u</span><span>a</span><span>S</span><span>c</span><span>a</span><span>p</span><span>e</span>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-bar-fill"></div>
+            </div>
+        </div>
     </div>
-  </header>
 
-  <main>
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-text">
-          <h1>CLIMAX Network</h1>
-          <p class="lead">$CLIMAX Utility Token — DeFi, staking, and marketplace for creator-driven projects. Simple. Scalable. Sustainable.</p>
-          <div class="hero-actions">
-            <a class="btn" href="#tokenomics">View Tokenomics</a>
-            <a class="btn ghost" href="whitepaper.md" download>Download Whitepaper</a>
-          </div>
-        </div>
-        <div class="hero-art">
-          <img src="./CLIMAX.jpg" alt="CLIMAX logo large" />
-        </div>
-      </div>
-    </section>
-
-    <section id="about" class="section">
-      <div class="container">
-        <h2>About CLIMAX</h2>
-        <p>CLIMAX Network is a utility token designed to accelerate the adoption of on-chain projects: providing staking mechanisms, a treasury for project grants, and a marketplace for NFTs & digital assets. The focus is on real utility, audit-ready security, and an economic design that resists speculative inflation.</p>
-        <ul class="features">
-          <li><strong>Utility:</strong> staking, fee-sharing, access to launchpad</li>
-          <li><strong>Governance-lite:</strong> token holders can prioritize treasury allocations</li>
-          <li><strong>Marketplace:</strong> buy and sell digital assets using $CLIMAX</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="tokenomics" class="section alt">
-      <div class="container">
-        <h2>Tokenomics</h2>
-        <div class="grid">
-          <div>
-            <h3>Ticker</h3>
-            <p><strong>$CLIMAX</strong></p>
-          </div>
-          <div>
-            <h3>Total Supply</h3>
-            <p><strong>1,000,000,000 $CLIMAX</strong></p>
-          </div>
-          <div>
-            <h3>Distribution</h3>
-            <ul>
-              <li>40% Liquidity & Ecosystem</li>
-              <li>20% Team (24-month vesting)</li>
-              <li>15% Staking Rewards</li>
-              <li>10% Treasury & Grants</li>
-              <li>10% Marketing & Partnerships</li>
-              <li>5% Private Sale</li>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <i class="fas fa-water"></i> AquaScape
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Beranda</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#gallery" class="nav-link">Galeri</a></li>
+                <li><a href="#tips" class="nav-link">Tips</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
             </ul>
-          </div>
-          <div>
-            <h3>Deflationary Mechanism</h3>
-            <p>A 0.5% burn fee on large transactions, plus periodic buybacks allocated to the treasury each quarter.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="roadmap" class="section">
-      <div class="container">
-        <h2>Roadmap</h2>
-        <ol class="roadmap">
-          <li><strong>Q1:</strong> Whitepaper, token contract, initial audit</li>
-          <li><strong>Q2:</strong> DEX listing, staking v1, marketplace beta</li>
-          <li><strong>Q3:</strong> Launchpad & grant program, bridge integration</li>
-          <li><strong>Q4:</strong> Governance tools, liquidity mining, strategic partnerships</li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="team" class="section alt">
-      <div class="container">
-        <h2>Team & Advisors</h2>
-        <p>The core team consists of Web3 developers, product managers, and legal/security advisors. (Details can be added based on the actual team.)</p>
-        <div class="team-grid">
-          <div class="member">
-            <div class="avatar">A</div>
-            <div>
-              <strong>A. Developer</strong>
-              <p>Lead Smart Contract & Infrastructure</p>
+            <div class="nav-actions">
+                <button class="dark-mode-toggle" id="dark-mode-toggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
-          </div>
-          <div class="member">
-            <div class="avatar">M</div>
-            <div>
-              <strong>M. Product</strong>
-              <p>Product & Partnerships</p>
-            </div>
-          </div>
         </div>
-      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Ciptakan Keindahan <span>Bawah Air</span></h1>
+            <p class="hero-subtitle">Temukan inspirasi aquascape terbaik untuk menciptakan ekosistem air tawar yang memukau di rumah Anda</p>
+            <div class="hero-buttons">
+                <a href="#gallery" class="btn btn-primary">Lihat Galeri</a>
+                <a href="#about" class="btn btn-secondary">Pelajari Lebih</a>
+            </div>
+            <div class="hero-stats glass">
+                <div class="stat-item">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Desain</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">1200+</span>
+                    <span class="stat-label">Komunitas</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Penghargaan</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
     </section>
 
-    <section id="faq" class="section">
-      <div class="container">
-        <h2>FAQ</h2>
-        <details>
-          <summary>What is the main purpose of $CLIMAX?</summary>
-          <p>To support the creator & DeFi ecosystem through utility token functions, marketplace, and grants.</p>
-        </details>
-        <details>
-          <summary>Is the token audited?</summary>
-          <p>A third-party audit is planned before the main public listing.</p>
-        </details>
-      </div>
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Tentang Aquascape</h2>
+                <p class="section-subtitle">Seni menata tanaman air dan hardscape dalam akuarium</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card glass-card">
+                    <div class="about-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Nature Style</h3>
+                    <p>Terinspirasi dari pemandangan alam seperti gunung, hutan, dan lembah yang direpresentasikan dalam akuarium.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3>Iwagumi Style</h3>
+                    <p>Menggunakan formasi batu sebagai elemen utama dengan tanaman karpet yang menciptakan kesan minimalis.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Dutch Style</h3>
+                    <p>Fokus pada keragaman tanaman air dengan penataan yang rapi mengikuti prinsip taman Belanda.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Diorama Style</h3>
+                    <p>Menciptakan pemandangan miniatur yang menceritakan sebuah kisah atau menggambarkan suatu tempat.</p>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <footer class="site-footer">
-      <div class="container">
-        <p>© <span id="year"></span> CLIMAX Network — Built for growth. Keep it real.</p>
-      </div>
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galeri Aquascape</h2>
+                <p class="section-subtitle">Koleksi karya aquascape terbaik dari berbagai gaya</p>
+            </div>
+            <div class="gallery-filter glass">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="iwagumi">Iwagumi</button>
+                <button class="filter-btn" data-filter="dutch">Dutch</button>
+                <button class="filter-btn" data-filter="diorama">Diorama</button>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="nature">
+                    <div class="gallery-img" style="background-image: url('https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600')"></div>
+                    <div class="gallery-info">
+                        <h4>Forest Dream</h4>
+                        <p>Nature Style</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="iwagumi">
+                    <div class="gallery-img" style="background-image: url('https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?w=600')"></div>
+                    <div class="gallery-info">
+                        <h4>Stone Valley</h4>
+                        <p>Iwagumi Style</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dutch">
+                    <div class="gallery-img" style="background-image: url('https://images.unsplash.com/photo-1535591273668-578e31182c4f?w=600')"></div>
+                    <div class="gallery-info">
+                        <h4>Garden Underwater</h4>
+                        <p>Dutch Style</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="nature">
+                    <div class="gallery-img" style="background-image: url('https://images.unsplash.com/photo-1571752726703-5e7d1f6a986d?w=600')"></div>
+                    <div class="gallery-info">
+                        <h4>Mountain Scape</h4>
+                        <p>Nature Style</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="diorama">
+                    <div class="gallery-img" style="background-image: url('https://images.unsplash.com/photo-1504472478235-9bc48ba4d60f?w=600')"></div>
+                    <div class="gallery-info">
+                        <h4>Hidden Path</h4>
+                        <p>Diorama Style</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="iwagumi">
+                    <div class="gallery-img" style="background-image: url('https://images.unsplash.com/photo-1520301255226-bf5f144451c1?w=600')"></div>
+                    <div class="gallery-info">
+                        <h4>Zen Rocks</h4>
+                        <p>Iwagumi Style</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dutch">
+                    <div class="gallery-img" style="background-image: url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600')"></div>
+                    <div class="gallery-info">
+                        <h4>Color Paradise</h4>
+                        <p>Dutch Style</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="diorama">
+                    <div class="gallery-img" style="background-image: url('https://images.unsplash.com/photo-1583212292454-1fe6229603b7?w=600')"></div>
+                    <div class="gallery-info">
+                        <h4>Ancient Ruins</h4>
+                        <p>Diorama Style</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section class="tips" id="tips">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Tips Aquascape</h2>
+                <p class="section-subtitle">Panduan untuk memulai dan merawat aquascape Anda</p>
+            </div>
+            <div class="tips-grid">
+                <div class="tip-card glass-card">
+                    <div class="tip-number">01</div>
+                    <h3>Pilih Akuarium</h3>
+                    <p>Mulailah dengan akuarium berukuran minimal 60cm untuk memberikan ruang kreativitas yang cukup.</p>
+                </div>
+                <div class="tip-card glass-card">
+                    <div class="tip-number">02</div>
+                    <h3>Substrate & Soil</h3>
+                    <p>Gunakan aqua soil berkualitas sebagai dasar untuk nutrisi tanaman yang optimal.</p>
+                </div>
+                <div class="tip-card glass-card">
+                    <div class="tip-number">03</div>
+                    <h3>Pencahayaan</h3>
+                    <p>Pilih lampu LED dengan spektrum yang tepat, 8-10 jam per hari untuk pertumbuhan tanaman ideal.</p>
+                </div>
+                <div class="tip-card glass-card">
+                    <div class="tip-number">04</div>
+                    <h3>CO2 & Nutrisi</h3>
+                    <p>Injeksi CO2 dan pupuk cair sangat penting untuk tanaman air tumbuh subur dan berwarna cerah.</p>
+                </div>
+                <div class="tip-card glass-card">
+                    <div class="tip-number">05</div>
+                    <h3>Hardscape</h3>
+                    <p>Tata batu dan kayu sebelum menanam. Ikuti golden ratio untuk komposisi yang harmonis.</p>
+                </div>
+                <div class="tip-card glass-card">
+                    <div class="tip-number">06</div>
+                    <h3>Perawatan Rutin</h3>
+                    <p>Ganti air 30% setiap minggu, trim tanaman, dan bersihkan filter secara berkala.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Hubungi Kami</h2>
+                <p class="section-subtitle">Bergabunglah dengan komunitas aquascape kami</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Lokasi</h4>
+                            <p>Jakarta, Indonesia</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@aquascape.id</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telepon</h4>
+                            <p>+62 812 3456 7890</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Nama Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <select>
+                            <option value="">Pilih Topik</option>
+                            <option value="konsultasi">Konsultasi Desain</option>
+                            <option value="perawatan">Tips Perawatan</option>
+                            <option value="komunitas">Bergabung Komunitas</option>
+                            <option value="lainnya">Lainnya</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3><i class="fas fa-water"></i> AquaScape</h3>
+                    <p>Komunitas pecinta aquascape Indonesia. Berbagi inspirasi dan pengetahuan untuk menciptakan keindahan bawah air.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                        <li><a href="#gallery">Galeri</a></li>
+                        <li><a href="#tips">Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Gaya</h4>
+                    <ul>
+                        <li><a href="#">Nature Style</a></li>
+                        <li><a href="#">Iwagumi Style</a></li>
+                        <li><a href="#">Dutch Style</a></li>
+                        <li><a href="#">Diorama Style</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Sumber Daya</h4>
+                    <ul>
+                        <li><a href="#">Tutorial</a></li>
+                        <li><a href="#">Forum</a></li>
+                        <li><a href="#">Marketplace</a></li>
+                        <li><a href="#">Event</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AquaScape Indonesia. All Rights Reserved.</p>
+            </div>
+        </div>
     </footer>
-  </main>
 
-<script>
-  // small UI script
-  document.getElementById('year').textContent = new Date().getFullYear();
-  const toggle = document.querySelector('.nav-toggle');
-  const nav = document.querySelector('.nav');
-  toggle && toggle.addEventListener('click', ()=> nav.classList.toggle('open'));
-</script>
+    <script src="script.js"></script>
 </body>
 </html>
-<section id="community">
-
-  <h2>Join Our Community</h2>
-  <p>
-    Be part of the revolution with $CLIMAX. Stay connected with us on our official channels:
-  </p>
-  <div class="social-links">
-    <a href="https://t.me/CLIMAXCOMUNITY" target="_blank" class="social-icon telegram">
-      <span>Telegram</span>
-    </a>
-    <a href="https://x.com/kumaresan_3" target="_blank" class="social-icon twitter">
-      <span>Twitter / X</span>
-    </a>
-  </div>
-</section>
