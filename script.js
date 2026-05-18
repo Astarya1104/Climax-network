@@ -2,6 +2,22 @@
 // AQUASCAPE WEBSITE - JAVASCRIPT
 // ==========================================
 
+// ==========================================
+// LOADING SCREEN
+// ==========================================
+window.addEventListener('load', () => {
+    const loadingScreen = document.getElementById('loading-screen');
+    
+    // Minimum display time for loading animation
+    setTimeout(() => {
+        loadingScreen.classList.add('hidden');
+        // Remove from DOM after transition
+        setTimeout(() => {
+            loadingScreen.style.display = 'none';
+        }, 600);
+    }, 2800);
+});
+
 document.addEventListener('DOMContentLoaded', () => {
     // Elements
     const navbar = document.getElementById('navbar');
